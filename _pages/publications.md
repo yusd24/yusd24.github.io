@@ -36,9 +36,10 @@ nav_order: 2
 </div>
 
 **With AI assistance**
-{: #with-ai} -->
-
+{: #with-ai}
 
 <div class="publications">
 {% bibliography -f papers -q @*[ai_assisted=true] %}
 </div>
+
+-->
