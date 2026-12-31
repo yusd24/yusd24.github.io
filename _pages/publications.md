@@ -15,13 +15,13 @@ nav_order: 2
 
 <br>
 
-**<h5>Without AI assistance</h5>**
+**Without AI assistance**
 
 <div class="publications">
 {% bibliography -f papers -q @*[ai_assisted!=true] %}
 </div>
 
-**<h5>With AI assistance</h5>**
+**With AI assistance**
 
 <div class="publications">
 {% bibliography -f papers -q @*[ai_assisted=true] %}
