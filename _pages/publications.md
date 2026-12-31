@@ -15,9 +15,15 @@ nav_order: 2
 
 <br>
 <p>
-  <a href="#without-ai">Without AI assistance</a>
+  <a href="#without-ai"
+     onclick="document.getElementById('without-ai').scrollIntoView({behavior: 'smooth'}); return false;">
+    Without AI assistance
+  </a>
   &nbsp; | &nbsp;
-  <a href="#with-ai">With AI assistance</a>
+  <a href="#with-ai"
+     onclick="document.getElementById('with-ai').scrollIntoView({behavior: 'smooth'}); return false;">
+    With AI assistance
+  </a>
 </p>
 <br>
 
