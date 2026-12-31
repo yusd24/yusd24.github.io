@@ -15,25 +15,27 @@ nav_order: 2
 
 <br>
 <p>
-  <a href="#without-ai"
-     onclick="document.getElementById('without-ai').scrollIntoView({behavior: 'smooth'}); return false;">
+  <button type="button" class="btn btn-link p-0"
+    onclick="document.getElementById('without-ai').scrollIntoView({behavior: 'smooth'});">
     Without AI assistance
-  </a>
+  </button>
   &nbsp; | &nbsp;
-  <a href="#with-ai"
-     onclick="document.getElementById('with-ai').scrollIntoView({behavior: 'smooth'}); return false;">
+  <button type="button" class="btn btn-link p-0"
+    onclick="document.getElementById('with-ai').scrollIntoView({behavior: 'smooth'});">
     With AI assistance
-  </a>
+  </button>
 </p>
 <br>
 
 **Without AI assistance**
+{: #without-ai}
 
 <div class="publications">
 {% bibliography -f papers -q @*[ai_assisted!=true] %}
 </div>
 
 **With AI assistance**
+{: #with-ai}
 
 <div class="publications">
 {% bibliography -f papers -q @*[ai_assisted=true] %}
