@@ -13,18 +13,10 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
-<br>
-<p>
-  <button type="button" class="btn btn-link p-0"
-    onclick="document.getElementById('without-ai').scrollIntoView({behavior: 'smooth'});">
-    Without AI assistance
-  </button>
-  &nbsp; | &nbsp;
-  <button type="button" class="btn btn-link p-0"
-    onclick="document.getElementById('with-ai').scrollIntoView({behavior: 'smooth'});">
-    With AI assistance
-  </button>
-</p>
+[Without AI assistance](/publications/){: onclick="document.getElementById('without-ai').scrollIntoView(); return false;"}
+ |
+[With AI assistance](/publications/){: onclick="document.getElementById('with-ai').scrollIntoView(); return false;"}
+
 <br>
 
 **Without AI assistance**
