@@ -14,7 +14,7 @@ nav_order: 2
 {% include bib_search.liquid %}
 
 [Without AI assistance](/publications/){: onclick="document.getElementById('without-ai').scrollIntoView(); return false;"}
- |
+&nbsp;&nbsp; | &nbsp;&nbsp;
 [With AI assistance](/publications/){: onclick="document.getElementById('with-ai').scrollIntoView(); return false;"}
 
 <br>
