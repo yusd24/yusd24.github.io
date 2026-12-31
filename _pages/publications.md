@@ -13,13 +13,15 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
-<h4>Without AI assistance</h4>
+__
+
+<h6>Without AI assistance</h6>
 
 <div class="publications">
 {% bibliography -f papers -q @*[ai_assisted!=true] %}
 </div>
 
-<h4>With AI assistance</h4>
+<h6>With AI assistance</h6>
 
 <div class="publications">
 {% bibliography -f papers -q @*[ai_assisted=true] %}
