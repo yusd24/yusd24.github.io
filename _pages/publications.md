@@ -19,27 +19,3 @@ nav_order: 2
 
 </div>
 
-
-<!-- {% include bib_search.liquid %}
-
-[Without AI assistance](/publications/){: onclick="document.getElementById('without-ai').scrollIntoView(); return false;"}
-&nbsp;&nbsp; | &nbsp;&nbsp;
-[With AI assistance](/publications/){: onclick="document.getElementById('with-ai').scrollIntoView(); return false;"}
-
-<br>
-
-**Without AI assistance**
-{: #without-ai}
-
-<div class="publications">
-{% bibliography -f papers -q @*[ai_assisted!=true] %}
-</div>
-
-**With AI assistance**
-{: #with-ai}
-
-<div class="publications">
-{% bibliography -f papers -q @*[ai_assisted=true] %}
-</div>
-
--->
