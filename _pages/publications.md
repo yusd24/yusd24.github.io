@@ -14,6 +14,12 @@ nav_order: 2
 {% include bib_search.liquid %}
 
 <br>
+<p>
+  <a href="#without-ai">Without AI assistance</a>
+  &nbsp; | &nbsp;
+  <a href="#with-ai">With AI assistance</a>
+</p>
+<br>
 
 **Without AI assistance**
 
