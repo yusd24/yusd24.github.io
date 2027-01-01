@@ -50,7 +50,7 @@
     <!-- Title -->
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
-    <div class="author">
+    {% capture author_text %}
       {% assign author_array_size = entry.author_array | size %}
 
       {% assign author_array_limit = author_array_size %}
@@ -146,7 +146,7 @@
         >
         </i>
       {% endif %}
-    </div>
+    {% endcapture %}
 
     <!-- Journal/Book title and date -->
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
@@ -191,8 +191,13 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
-    <div class="periodical">
-      {{ periodical | strip }}
+    {% assign publication_info = periodical | strip %}
+    {% assign publication_info_text = publication_info | strip_html | strip %}
+    <div class="author">
+      {{- author_text | strip -}}
+      {%- if publication_info_text != blank -%}
+        , <span class="periodical">{{ publication_info }}</span>
+      {%- endif -%}
     </div>
     <div class="periodical">
       {{ entry.note | strip }}
