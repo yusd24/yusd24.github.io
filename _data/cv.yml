@@ -65,7 +65,18 @@ cv:
         summary: "Completed mandatory military service in Taiwan."
 
     Preprints:
-      - title: 'On the hyperplane conjecture'
+
+    - title: 'On the hyperplane conjecture'
+        authors:
+        - Yu-Wei Fan
+        - Tsung-Ju Lee
+        - Chunyi Li
+        date: "2026-12-25"
+        journal: arXiv
+        url: https://arxiv.org/pdf/2612.42107
+        summary: ""
+
+    - title: 'On the hyperplane conjecture'
         authors:
         - Tsung-Ju Lee
         date: "2026-10-20"
